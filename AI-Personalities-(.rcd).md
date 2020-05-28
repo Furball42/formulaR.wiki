@@ -25,6 +25,6 @@ MinRacingSkill = 100.00
 * `.rdc` gets added to the `.mas` file
 * `.rdc` can contain whole grid
 
-*Links*
+*Links
 https://forum.studio-397.com/index.php?threads/rcd-talent-file.52996/
 
