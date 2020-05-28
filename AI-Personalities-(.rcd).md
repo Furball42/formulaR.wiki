@@ -21,4 +21,6 @@ MinRacingSkill = 100.00
 }
 }`
 
-* class_name should match in `.veh` file
+* `class_name` should match in `.veh` file
+* `.rdc` gets added to the `.mas` file
+* `.rdc` can contain whole grid
