@@ -29,4 +29,5 @@ MinRacingSkill = 100.00
 *Links*
 
 https://forum.studio-397.com/index.php?threads/rcd-talent-file.52996/
-
+https://forum.studio-397.com/index.php?threads/ai-rcd-files.64910/
+https://forum.studio-397.com/index.php?threads/the-definitive-ai-settings-thread.38584/
