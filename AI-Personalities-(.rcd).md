@@ -24,3 +24,7 @@ MinRacingSkill = 100.00
 * `class_name` should match in `.veh` file
 * `.rdc` gets added to the `.mas` file
 * `.rdc` can contain whole grid
+
+*Links*
+https://forum.studio-397.com/index.php?threads/rcd-talent-file.52996/
+
