@@ -1,0 +1,22 @@
+`class_name
+{
+default{}
+racer name
+{
+Nationality = British
+DateofBirth = 07-1-1985
+Starts = 141
+Poles = 35
+Wins = 27
+DriversChampionships = 1
+Aggression = 100.0
+Composure = 100.00
+Speed = 100.0
+QualifySpeed = 100.0
+WetSpeed = 95.00
+Crash = 0.00
+Recovery = 100.0
+CompletedLaps = 100.00
+MinRacingSkill = 100.00
+}
+}`
