@@ -26,5 +26,6 @@ MinRacingSkill = 100.00
 * `.rdc` can contain whole grid
 
 *Links
+
 https://forum.studio-397.com/index.php?threads/rcd-talent-file.52996/
 
