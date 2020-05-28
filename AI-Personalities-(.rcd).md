@@ -20,3 +20,5 @@ CompletedLaps = 100.00
 MinRacingSkill = 100.00
 }
 }`
+
+* class_name should match in `.veh` file
