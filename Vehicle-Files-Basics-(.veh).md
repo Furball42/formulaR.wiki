@@ -1,7 +1,7 @@
 VEH points to HDV which defines the TBC which defines the TGM.
 
 * `Mass` to change chassis mass
-* `BodyDragBase` 
+* `BodyDragBase` - higher = more drag
 
 
 *Links*
