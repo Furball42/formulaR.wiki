@@ -1,0 +1,8 @@
+* Road America [NA]
+* Monaco [EU]
+* Redbull Ring [EU]
+* Le Mans Bugatti [EU]
+* Macau [Asia]
+* Paul Ricard [EU]
+* Donnington [EU]
+* Okayama [Asia]
